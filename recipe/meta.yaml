@@ -1,4 +1,4 @@
-{% set version = "1.0-2" %}
+{% set version = "1.0-3" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,10 +9,10 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/ROI.plugin.lpsolve_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/ROI.plugin.lpsolve/ROI.plugin.lpsolve_{{ version }}.tar.gz
-  sha256: b225677ed988bf349ae59f6c682f553c8c7b128f23b2bcb71f6ae982bf0bef75
+  sha256: 590ee478abbfba698c25ea7f91e868b4f7196fb97381682c80cc4a02f1136a65
 
 build:
-  number: 2
+  number: 0
   noarch: generic
   rpaths:
     - lib/R/lib/
