@@ -3,7 +3,7 @@
 
 package:
   name: r-roi.plugin.lpsolve
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b225677ed988bf349ae59f6c682f553c8c7b128f23b2bcb71f6ae982bf0bef75
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
